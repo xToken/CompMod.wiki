@@ -1,3 +1,17 @@
+## ProGMod R1 B6 (18-12-18)
+### Gorge
+- Gorge upgrades cost increased from 0 to 1
+- Gorges can put out structures that are on fire 100% of the time.
+### Lerk
+- Lerk upgrades cost increased from 0 to 3
+### Fade
+- Fade cost increased from 20 to 25
+- Fade upgrade cost increased from 0 to 5
+### Onos
+- Onos cost increased from 25 to 40
+- Onos upgrade cost increased from 0 to 8
+- Onos base armor increased from 300 to 400
+***
 ## ProGMod R1 B4 (15-12-18)
 ### Skulk:
 - Skulk will respawn with their last evolved upgrades.
