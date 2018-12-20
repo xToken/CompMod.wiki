@@ -8,7 +8,7 @@ With this in mind, here are some example of changes that can be expected in the 
 
 ## Aliens
 We are looking at a full tech tree rework that will include change like:
-* Lower alien lifeform PRES costs (IE: Lerk/Fade/Onos = 25/30/35)
+* Lower alien lifeform PRES costs (IE: Lerk/Fade/Onos = 15/25/40)
 * Adjust alien lifeforms to be more equal in effectiveness, but differing in roles.
 * Alien commander has more upgrades that are lifeform focused.
 * Alien passive chambers unlinked from hives, spur/shell/veil cost increases
