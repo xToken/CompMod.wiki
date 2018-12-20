@@ -86,7 +86,7 @@
 ### Weapons/Armor Upgrades:
 - Weapons 2 & Armor 2 now require Advanced Armory
 - Weapons 3 & Armor 3 now require Prototype Lab
-### ArmsLab:
+### Arms Lab:
 - Arms Lab build time decreased from 17 to 12
 - Arms Lab health decreased from 1650 to 1500
 - Arms Lab armor decreased from 500 to 250
