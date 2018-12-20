@@ -24,6 +24,11 @@
 - Harvester max health lowered from 2200 to 2000
 - Harvester max armor lowered from 250 to 200
 ***
+## ProGMod R1 B5 (15-12-18)
+### Hallucination:
+- Only 1 hallucination will be created per use
+- Hallucination lifetime decreased from 30 to 15 seconds
+***
 ## ProGMod R1 B4 (15-12-18)
 ### Drifter:
 - Drifter abilities removed from drifter and are now directly castable anywhere by Khamm.
