@@ -1,4 +1,3 @@
-# Changelog from most recent patch:
 ## ProGMod R1 B7 (19-12-18)
 
 ### Lerk:
