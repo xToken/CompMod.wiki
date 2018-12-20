@@ -1,3 +1,15 @@
+## ProGMod R1 B7 (19-12-18)
+### Lerk
+- Lowered Lerk upgrades cost from 3 to 2
+- Lowered Lerk health from 200 to 190
+### Fade
+- Lowered Fade upgrades cost from 5 to 3
+- Lowered Fade base armor from 80 to 70
+- Lowered Fade max carapace armor from 200 to 160
+### Onos
+- Lowered Onos upgrades cost from 8 to 4
+- Increased Onos health from 800 to 850
+***
 ## ProGMod R1 B6 (18-12-18)
 ### Gorge
 - Gorge upgrades cost increased from 0 to 1
