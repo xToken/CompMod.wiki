@@ -33,7 +33,7 @@
 ### BugFix:
 - Fixed GrenadeLaunchers not dealing correct 4x damage to structures
 ***
-Other changes are archiving on their respective sub pages:
+Previous changelogs are archiving on their respective sub pages:
 ## [Alien Ability Changes](https://github.com/xToken/CompMod/wiki/Alien-Ability-Changes)
 ## [Alien Lifeform Changes](https://github.com/xToken/CompMod/wiki/Alien-Lifeform-Changes)
 ## [Alien Team Changes](https://github.com/xToken/CompMod/wiki/Alien-Team-Changes)
