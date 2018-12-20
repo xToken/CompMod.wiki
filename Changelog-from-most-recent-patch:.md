@@ -1,37 +1,16 @@
-## ProGMod R1 B7 (19-12-18)
-
-### Lerk:
-- Lowered Lerk upgrades cost from 3 to 2
-- Lowered Lerk health from 200 to 190
-### Fade:
-- Lowered Fade upgrades cost from 5 to 3
-- Lowered Fade base armor from 80 to 70
-- Lowered Fade max carapace armor from 200 to 160
-### Onos:
-- Lowered Onos upgrades cost from 8 to 4
-- Increased Onos health from 800 to 850
-### Arms Lab:
-- Increased Arms Lab cost from 10 to 20
-- Decreased Weapons1/Armor1 cost from 20 to 15
-- Increased Weapons3/Armor3 cost from 40 to 45
-### Jetpack:
-- Increased Jetpack pRes cost from 5 to 10
+## ProGMod R1 B8 (20-12-18)
 ### Shotgun:
-- Increased SG Choke Upgrade minimum range falloff from 6.5 to 8
+- Tightened spread, against fade you should be able to reliably hit all pellets up to around 6m (was 3m previously).
 ### MG:
-- Increased base MG clip size from 75 to 100
-- Increased upgraded MG clip size from 100 to 125
+- Decreased damage from 15 to 14
 ### Flamethrower:
-- Increased base flamethrower range from 6 to 7
-- Increased upgraded flamethrower range from 9 to 10
-- Flamethrower now deals structural damage
-- Flamethrower DOT now deals no damage
+- Increased damage from 20 to 25
+- Increased attack cone from 0.08 to 0.15
 ### Welder:
-- Welder now repairs 50 player armor a second, up from 20 (structures still the same at 90/s)
-### Marine:
-- Walk binding is now using the 'SecondaryMovementModifier' binding (Same as original CompMod/Current NSL Comp Mod)
-### BugFix:
-- Fixed GrenadeLaunchers not dealing correct 4x damage to structures
+- Lowered player welding rate from 50 to 30
+- Increased structure repair rate from 90 to 120
+### Shift:
+- Fixed bug allowing shift passive to work before shift was fully constructed
 ***
 Previous changelogs are archiving on their respective sub pages:
 ## [Alien Ability Changes](https://github.com/xToken/CompMod/wiki/Alien-Ability-Changes)
