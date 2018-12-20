@@ -12,7 +12,7 @@
 ### Shift:
 - Fixed bug allowing shift passive to work before shift was fully constructed
 ***
-Previous changelogs are archiving on their respective sub pages:
+Previous changelogs are archived on their respective sub pages:
 ## [Alien Ability Changes](https://github.com/xToken/CompMod/wiki/Alien-Ability-Changes)
 ## [Alien Lifeform Changes](https://github.com/xToken/CompMod/wiki/Alien-Lifeform-Changes)
 ## [Alien Team Changes](https://github.com/xToken/CompMod/wiki/Alien-Team-Changes)
