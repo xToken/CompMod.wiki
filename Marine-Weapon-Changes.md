@@ -83,6 +83,11 @@
 - Welder attack range slightly lowered.
 - Welder damage type changed from flame to structural
 ***
+## ProGMod R1 B2 (8-12-18)
+### Shotgun:
+- Increased SG rate of fire by ~6.5%
+- Shotgun damage falloff starting range increased to 5m from 4m
+***
 ## ProGMod R1 B1 (7-12-18)
 ### Shotgun:
 - Shotgun pellets per shot lowered to 10, damage increased to 17 per pellet (Same overall damage).
