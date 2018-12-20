@@ -1,5 +1,5 @@
 ## ProGMod R1 B6 (18-12-18)
-## Hydra:
+### Hydra:
 - Hydra RoF normalized to 1/s
 - Hydra damage increased from 15 to 20
 ### Focus:
