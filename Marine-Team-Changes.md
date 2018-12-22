@@ -1,4 +1,4 @@
-### ProGMod R1 B7 (19-12-18)
+## ProGMod R1 B7 (19-12-18)
 ### Arms Lab:
 - Increased Arms Lab cost from 10 to 20
 - Decreased Weapons1/Armor1 cost from 20 to 15
