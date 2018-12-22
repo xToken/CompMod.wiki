@@ -1,3 +1,11 @@
+## ProGMod R1 B9 (21-12-18)
+### Alien Structures:
+- Fixed infestation remaining behind when structures were echoed to a new location.
+***
+## ProGMod R1 B8 (20-12-18)
+### Shift:
+- Fixed bug allowing shift passive to work before shift was fully constructed
+***
 ## ProGMod R1 B6 (18-12-18)
 ### Hydra:
 - Hydra RoF normalized to 1/s
