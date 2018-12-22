@@ -13,3 +13,5 @@
 [Marine Team Changes](https://github.com/xToken/CompMod/wiki/Marine-Team-Changes)
 
 [Marine Weapon Changes](https://github.com/xToken/CompMod/wiki/Marine-Weapon-Changes)
+
+[Other Changes](https://github.com/xToken/CompMod/wiki/Other-Changes)
