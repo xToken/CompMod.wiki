@@ -1,3 +1,7 @@
+## ProGMod R1 B9 (21-12-18)
+### Spikes:
+- Removed damage falloff
+***
 ## ProGMod R1 B6 (18-12-18)
 ### Hydra:
 - Hydra RoF normalized to 1/s
