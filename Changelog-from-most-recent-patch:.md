@@ -18,4 +18,5 @@ Previous changelogs are archived on their respective sub pages:
 ## [Alien Team Changes](https://github.com/xToken/CompMod/wiki/Alien-Team-Changes)
 ## [Marine Class Changes](https://github.com/xToken/CompMod/wiki/Marine-Class-Changes)
 ## [Marine Team Changes](https://github.com/xToken/CompMod/wiki/Marine-Team-Changes)
-## [Marine WeaponChanges](https://github.com/xToken/CompMod/wiki/Marine-Weapon-Changes)
+## [Marine Weapon Changes](https://github.com/xToken/CompMod/wiki/Marine-Weapon-Changes)
+## [Other Changes](https://github.com/xToken/CompMod/wiki/Other-Changes)
