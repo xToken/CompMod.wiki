@@ -1,3 +1,4 @@
+
 ## ProGMod R1 B4 (15-12-18)
 - Starting tRes is now 50 per team (Decreased from 60)
 - Starting pRes is now 10 per player on both teams (Decreased from 15/12 on Marines/Aliens)
