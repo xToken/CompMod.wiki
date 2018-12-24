@@ -3,6 +3,8 @@
 - Base speed lowered from 5.8 to 5.7
 ### JetpackMarine:
 - Fly speed lowered from 11 to 10.5 (This cap is only on the initial jump boost, you can accelerate past this with multiple 'jumps' in air)
+### Bugfix:
+- Fixed nano armor not working as expected, and fixed client side mismatch.
 ***
 ## ProGMod R1 B7 (19-12-18)
 ### Jetpack Marine:
