@@ -1,3 +1,9 @@
+## ProGMod R1 B10 (23-12-18)
+### Shotgun:
+- Shotgun damage falloff range adjusted to 6m
+- Shotgun tier 1 upgrade increases reload speed
+- Shotgun tier 2 upgrade increases fire rate
+***
 ## ProGMod R1 B9 (21-12-18)
 ### Flamethrower
 - Lowered damage from 25 to 16
