@@ -1,19 +1,24 @@
-## ProGMod R1 B9 (21-12-18)
-### Spikes:
-- Removed damage falloff
-### Flamethrower
-- Lowered damage from 25 to 16
-- Decreased attack cone from 0.15 to 0.05
-- Decreased initial range from 7 to 5
-- Decreased upgraded range from 10 to 8
-- Changed damage type back to normal from structural
-- Increased burn damage from 0 to 25 (50/s)
-- Lowered max burn duration from 20 to 15
-- Fixed OnFire damage not applying when structures are still being damaged
-### Pistol:
-- Changed damage type to Normal
-### Alien Structures:
-- Fixed infestation remaining behind when structures were echoed to a new location.
+## ProGMod R1 B10 (23-12-18)
+### Bilebomb:
+- Bilebomb moved to hive 1 tech
+### Onos:
+- Cost reduced from 40 to 35
+### Drifter:
+- Build speed reduction reverted to vanilla speed (Increased by 33%)
+### Alien Tech:
+- Tier 1 tech research times adjusted to 30s
+- Tier 2 tech research times adjusted to 60s
+- Tier 3 tech research times adjusted to 90s
+### Shotgun:
+- Shotgun damage falloff range adjusted to 6m
+- Shotgun tier 1 upgrade increases reload speed
+- Shotgun tier 2 upgrade increases fire rate
+### Marine:
+- Base speed lowered from 5.8 to 5.7
+### JetpackMarine:
+- Fly speed lowered from 11 to 10.5 (This cap is only on the initial jump boost, you can accelerate past this with multiple 'jumps' in air)
+### Bugfix:
+- Fixed nano armor not working as expected, and fixed client side mismatch.
 ***
 Previous changelogs are archived on their respective sub pages:
 ## [Alien Ability Changes](https://github.com/xToken/CompMod/wiki/Alien-Ability-Changes)
