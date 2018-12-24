@@ -1,3 +1,7 @@
+## ProGMod R1 B10 (23-12-18)
+### Onos:
+- Cost reduced from 40 to 35
+***
 ## ProGMod R1 B7 (19-12-18)
 ### Lerk
 - Lowered Lerk upgrades cost from 3 to 2
