@@ -1,3 +1,11 @@
+## ProGMod R1 B10 (23-12-18)
+### Drifter:
+- Build speed reduction reverted to vanilla speed (Increased by 33%)
+### Alien Tech:
+- Tier 1 tech research times adjusted to 30s
+- Tier 2 tech research times adjusted to 60s
+- Tier 3 tech research times adjusted to 90s
+***
 ## ProGMod R1 B9 (21-12-18)
 ### Alien Structures:
 - Fixed infestation remaining behind when structures were echoed to a new location.
