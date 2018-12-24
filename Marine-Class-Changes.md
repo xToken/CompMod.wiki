@@ -1,3 +1,9 @@
+## ProGMod R1 B10 (23-12-18)
+### Marine:
+- Base speed lowered from 5.8 to 5.7
+### JetpackMarine:
+- Fly speed lowered from 11 to 10.5 (This cap is only on the initial jump boost, you can accelerate past this with multiple 'jumps' in air)
+***
 ## ProGMod R1 B7 (19-12-18)
 ### Jetpack Marine:
 - Increased Jetpack pRes cost from 5 to 10
