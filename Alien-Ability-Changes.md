@@ -1,3 +1,7 @@
+## ProGMod R1 B10 (23-12-18)
+### Bilebomb:
+- Bilebomb moved to hive 1 tech
+***
 ## ProGMod R1 B9 (21-12-18)
 ### Spikes:
 - Removed damage falloff
