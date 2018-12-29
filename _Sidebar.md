@@ -1,6 +1,7 @@
 [Homepage](https://github.com/xToken/CompMod/wiki)
 
-[Changelog](https://github.com/xToken/CompMod/wiki/Changelog-from-most-recent-patch)
+[Recent Changes](https://github.com/xToken/CompMod/wiki/Changelog-from-most-recent-patch)
+[Overview of Changes](https://github.com/xToken/CompMod/wiki/)
 ***
 [Alien Ability Changes](https://github.com/xToken/CompMod/wiki/Alien-Ability-Changes)
 
