@@ -2,7 +2,9 @@
 
 [Recent Changes](https://github.com/xToken/CompMod/wiki/Changelog-from-most-recent-patch)
 
-[Overview of Changes](https://github.com/xToken/CompMod/wiki/Overview-of-Changes)
+[Overview of Alien Changes](https://github.com/xToken/CompMod/wiki/Overview-of-Alien-Changes)
+
+[Overview of Marine Changes](https://github.com/xToken/CompMod/wiki/Overview-of-Alien-Changes)
 ***
 [Alien Ability Changes](https://github.com/xToken/CompMod/wiki/Alien-Ability-Changes)
 
