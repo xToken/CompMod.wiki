@@ -9,7 +9,7 @@
 	- Automatically selected upgrades for Skulks is disabled
 	- Maximum carapace armor increased from 30 to 40
 
-	#### Gorge:
+#### Gorge:
 	- Speed increased to 6.75 from 6.0
 	- Air control increased to 18 from 6
 	- Air friction lowered to .12-.15 from .2
