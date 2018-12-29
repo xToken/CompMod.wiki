@@ -131,15 +131,17 @@
 	- Adjusted health from 2000/2300 to 1800/2000
 	- Adjusted armor from 200/320 to 10/200
 	- Harvester cost increased to 10
-### Cyst:
-	- Removed from the game
 ### Hive:
 	- Infestation spreads further (25m up from 20m)
+### Cyst:
+	- Disabled
 ### Biomass:
-	- No longer researchable
+	- Disabled
 ### Nutrient Mist:
 	- Disabled
 ### Contamination:
+	- Disabled
+### Rupture:
 	- Disabled
 ### Researches:
 	- Leap research cost increased from 15 to 20
