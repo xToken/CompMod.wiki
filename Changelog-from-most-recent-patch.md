@@ -44,12 +44,15 @@
 - Targets hit no longer regenerate energy at a reduced rate, still attack at a reduced rate however.
 ### Cluster Grenade:
 - Now lights structures on fire for additional burning damage.
+### Robotics Factory:
+- Robotics Factory no longer requires Infantry Portal to be dropped first
+- Robotics Factory now requires a Command Station (:D)
+### Extractor:
+- Extractor now requires a Command Station (:D)
 ### Misc:
 - Added predicted doors
 - Tournament mode is now networked to clients
 - Health bars are disabled in tournament mode
-- Robotics Factory no longer requires Infantry Portal to be dropped first
-- Extractors & Robotics Factory require Command Station (:D)
 - Added texture remapping system to allow for new tech icons
 ***
 Previous changelogs are archived on their respective sub pages:
