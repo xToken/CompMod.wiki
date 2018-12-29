@@ -2,7 +2,7 @@
 ### Skulk:
 	- Adjusted wallhop to allow better chaining of jumps
 	- Speed increased to 8.0 from 7.25
-	- Decreased model size by 10% from the front
+	- Decreased model width by 10% from the front
 	- Decreased bite cone from 1.2 wide and 1.2 tall to 0.8 wide and 1.0 tall
 	- Skulks will respawn with their last evolved upgrades in full effect
 	- Automatically selected upgrades for Skulks is disabled
