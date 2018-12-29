@@ -1,3 +1,16 @@
+## ProGMod R1 B12 (28-12-18)
+### Fade:
+- Adjusted fix for model offset on crouching fades while blinking to hopefully prevent floor fades
+***
+## ProGMod R1 B11 (26-12-18)
+### Skulk:
+- Decreased model size by 10% from the front
+- Decreased bite cone from 1.0 and 1.2 to 0.8 and 1.0
+### Onos:
+- Disabled 'Stampede' effects, cannot charge through players and doesn't send marines flying.
+### Fade:
+- Added slightly modified ceiling fix for crouching fades
+***
 ## ProGMod R1 B10 (23-12-18)
 ### Onos:
 - Cost reduced from 40 to 35
