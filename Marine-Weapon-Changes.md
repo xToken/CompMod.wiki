@@ -1,3 +1,20 @@
+## ProGMod R1 B12 (28-12-18)
+### Marine Bullet Weapons:
+- Reverted bullet size change.  This will be revisited later based on additional testing to be conducted.
+### Armory:
+- Adjusted position of shotgun, flamethrower, grenade launcher and MG to match vanilla
+***
+## ProGMod R1 B11 (26-12-18)
+### Marine Bullet Weapons:
+- Removed 'BulletSize' on all Marine bullet weapons which was effectively increasing the size of all hitboxes.
+### Pulse Grenade:
+- Removed 3m hit scan!
+- Now deals full damage to targets directly hit.
+- Hit 'grace' is 0.15m
+- Targets hit no longer regenerate energy at a reduced rate, still attack at a reduced rate however.
+### Cluster Grenade:
+- Now lights structures on fire for additional burning damage.
+***
 ## ProGMod R1 B10 (23-12-18)
 ### Shotgun:
 - Shotgun damage falloff range adjusted to 6m
