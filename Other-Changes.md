@@ -1,4 +1,3 @@
-## Other changes that dont fit anywhere else
 - Added predicted doors
 - Tournament mode is now networked to clients
 - Health bars are disabled in tournament mode
