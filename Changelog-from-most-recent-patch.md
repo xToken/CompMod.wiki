@@ -1,3 +1,11 @@
+## ProGMod R1 B12 (28-12-18)
+### Marine Bullet Weapons:
+- Reverted bullet size change.  This will be revisited later based on additional testing to be conducted.
+### Fade:
+- Adjusted fix for model offset on crouching fades while blinking to hopefully prevent floor fades
+### Armory:
+- Adjusted position of shotgun, flamethrower, grenade launcher and MG to match vanilla
+***
 ## ProGMod R1 B11 (26-12-18)
 ### Marine Bullet Weapons:
 - Removed 'BulletSize' on all Marine bullet weapons which was effectively increasing the size of all hitboxes.
