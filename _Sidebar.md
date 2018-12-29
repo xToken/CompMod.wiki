@@ -4,7 +4,7 @@
 
 [Overview of Alien Changes](https://github.com/xToken/CompMod/wiki/Overview-of-Alien-Changes)
 
-[Overview of Marine Changes](https://github.com/xToken/CompMod/wiki/Overview-of-Alien-Changes)
+[Overview of Marine Changes](https://github.com/xToken/CompMod/wiki/Overview-of-Marine-Changes)
 ***
 [Alien Ability Changes](https://github.com/xToken/CompMod/wiki/Alien-Ability-Changes)
 
