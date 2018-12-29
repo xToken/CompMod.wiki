@@ -1,3 +1,22 @@
+## ProGMod R1 B11 (26-12-18)
+### Crag:
+- Increased move speed from 1.5 to 3
+- Adjusted health from 600/700 to 400/600
+- Adjusted armor from 200/340 to 100/200
+- Lowered cost from 13 to 10
+### Shift:
+- Increased move speed from 1.5 to 3
+- Adjusted health from 750/1100 to 450/700
+- Lowered cost from 13 to 10
+### Shade:
+- Increased move speed from 1.5 to 3
+- Adjusted health from 750/1500 to 500/800
+- Adjusted armor from 0/0 to 50/100
+- Lowered cost from 13 to 10
+### Drifters:
+- Decreased cost from 8 to 5
+- Decreased health from 300 to 150
+***
 ## ProGMod R1 B10 (23-12-18)
 ### Drifter:
 - Build speed reduction reverted to vanilla speed (Increased by 33%)
