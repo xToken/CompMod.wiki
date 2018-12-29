@@ -1,3 +1,10 @@
+## ProGMod R1 B11 (26-12-18)
+### Robotics Factory:
+- Robotics Factory no longer requires Infantry Portal to be dropped first
+- Robotics Factory now requires a Command Station (:D)
+### Extractor:
+- Extractor now requires a Command Station (:D)
+***
 ## ProGMod R1 B7 (19-12-18)
 ### Arms Lab:
 - Increased Arms Lab cost from 10 to 20
