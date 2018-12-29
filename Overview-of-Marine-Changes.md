@@ -1,1 +1,176 @@
-hi
+## Marine Changes vs Vanilla NS2
+### Marine:
+	- Added walk for Marines
+	- Base speed increased to 5.7 from 5.0
+	- Slightly improved air control, can double jump uphil (More tweaks coming!)
+	- Sprint removed.
+	- Weight calculation adjusted, higher weights are required for larger impacts on movement speed
+### Jetpack Marine:
+	- Base flight speed increased to 10.5 from 9
+	- Cost decreased from 15 to 10 pRes
+	- Weight calculation adjusted, higher weights are required for larger impacts on movement speed/flight speed
+	- Higher weights will no longer cause increased fuel usage
+### Exo:
+	- Speed increased to 6 from 5.75
+	- Model size decreased by 10%
+	- Cost decreased from 55 to 30 pRes (Minigun & Railgun)
+	- Now purchased at the Robotics Factory
+### Shotgun:
+	- Cost decreased from 20 to 15 pRes
+	- Pellets per shot lowered to 10, damage increased to 17 per pellet (Same overall damage).
+	- Tightened and reworked spread
+	- Base RoF increased by ~8%
+	- Added damage falloff, starts at 6m
+	- After 16m, damage will decreased to 1 per pellet
+	- Tier 1 upgrade increases reload speed by 20%
+	- Tier 2 upgrade increases fire rate by 8%
+### MG:
+	- Increased damage from 9 to 14
+	- Damage type changed to do full damage to players, 50% damage to structures. (Previously it did 1.5x to players)
+	- Lowered base clip size from 125 to 100
+	- Tier 1 upgrade decreased weight from 0.4 to 0.25
+	- Tier 2 upgrade increased clip size from 100 to 125 and increases reload speed by 40%
+### Grenade Launcher:
+	- Damage lowered from 165 to 80 (Quadruple vs structures)
+	- Now benefits from weapon upgrades
+### Welder:
+	- Cost increased from 3 to 10 pRes
+	- You will always respawn with a welder once purchased
+	- Increased player welding rate from 20 to 30
+	- Increased structure repair rate from 90 to 120
+	- Welders do not drop on death now (you still always respawn with one, and can drop it for a teammate)
+### Flamethrower
+	- Cost decreased from 20 to 10 pRes
+	- Lowered damage from 25 to 16
+	- Decreased attack cone from 0.15 to 0.05
+	- Decreased initial range from 7 to 5
+	- Decreased upgraded range from 10 to 8
+	- Changed damage type back to normal from structural
+	- Increased burn damage from 0 to 25 (50/s)
+	- Lowered max burn duration from 20 to 15
+	- Fixed OnFire damage not applying when structures are still being damaged
+	- Now benefits from weapon upgrades
+### Pistol:
+	- Changed damage type to Normal
+### Mines:
+	- Cost lowered from 10 to 5 pRes
+	- Health increased from 30 to 80
+	- Armor increased from 0 to 10
+	- 'Arm' timer is 0.03 seconds, previously was 0.17
+	- Can be destroyed before they fully deploy (~4 seconds) without exploding
+### Grenades:
+	- Cost increased from 2 to 10 pRes
+	- Once purchased, you will always respawn with the last purchased grenade type.  You can change to the other types for 2 pRes.
+### Pulse Grenade:
+	- Removed 3m hit scan!
+	- Now deals full damage to targets directly hit.
+	- Hit 'grace' is 0.15m
+	- Targets hit no longer regenerate energy at a reduced rate, still attack at a reduced rate however.
+### Cluster Grenade:
+	- Now lights structures on fire for additional burning damage.
+### Weapon Weights:
+	- Weight calculation is now non-linear and does not allow speeds beyond the 'max speed' when going under the default threshold
+	- Weight has been adjusted, weapon weights listed below:
+		- Pistol Weight = 0.05
+		- Rifle Weight = 0.175
+		- Grenade Launcher Weight = 0.3
+		- Flamethrower Weight = 0.2
+		- Shotgun Weight = 0.225
+		- MG Weight = 0.4
+		- MG Upgraded Weight = 0.25
+		- Hand Grenades Weight = 0.05
+		- LayMine Weight = 0.075
+		- Welder Weight = 0.05
+### Weapon Drops:
+	- Shotgun drop cost increased from 20 to 25 tRes
+	- Shotgun drop requires prototype lab
+	- MG drop cost increased from 20 to 25 tRes
+	- MG drop requires prototype lab
+	- GL drop cost increased from 20 to 25 tRes
+	- GL drop requires prototype lab
+	- Flamethrower drop cost decreased from 20 to 15 tRes
+	- Flamethrower drop requires Advanced Armory
+	- Welder drop cost increased from 5 to 15 tRes
+	- Welder drop requires Armory
+	- Jetpack drop cost increased from 15 to 20 tRes
+	- Jetpack drop requires prototype lab
+	- Mines drop requires Advanced Armory	
+### Extractors:
+	- Build time increased to 15 from 11
+	- Extractor now requires a Command Station (:D)
+### Weapons/Armor Upgrades:
+	- Weapons 2 & Armor 2 now require Advanced Armory
+	- Weapons 3 & Armor 3 now require Prototype Lab
+	- Decreased Weapons1/Armor1 cost from 20 to 15 tRes
+	- Increased Weapons3/Armor3 cost from 40 to 45 tRes
+### Arms Lab:
+	- Arms Lab no longer requires Armory
+	- Arms Lab cost increased from 15 to 20 tRes
+### Observatory:
+	- No longer requires Armory
+	- Cost increased from 10 to 15 tRes
+### Robotics Factory:
+	- Robotics Factory no longer requires Infantry Portal to be dropped first
+	- Robotics Factory now requires a Command Station (:D)
+### MAC:
+	- MAC cost increased from 5 to 8 tRes
+	- MAC armor decreased from 50 to 0
+### Jetpack Research:
+	- Cost decreased from 25 to 20 tRes
+### Mine Research:
+	- Research time increased from 20 to 45
+### Grenade Research:
+	- Research time increased from 10 to 15
+### Catpack Research:
+	- Requires prototype lab
+### Flamethrower Upgrade 1 added:
+	- Cost: 15 tRes
+	- Research Time: 60 seconds
+	- Requires: Armory
+	- Grants: Increases range from 5 to 8
+### Shotgun Upgrade 1 added:
+	- Cost: 15 tRes
+	- Research Time: 60 seconds
+	- Requires: Advanced Armory
+	- Grants: Increases reload speed by 20%
+### Shotgun Upgrade 2 added:
+	- Cost: 30 tRes
+	- Research Time: 120 seconds
+	- Requires: Prototype Lab
+	- Grants: Increases RoF by ~8%
+### MG Upgrade 1 added:
+	- Cost: 15 tRes
+	- Research Time: 60 seconds
+	- Requires: Advanced Armory
+	- Grants: Decreases weapon weight from 0.4 to 0.25
+### MG Upgrade 2 added:
+	- Cost: 30 tRes
+	- Research Time: 120 seconds
+	- Requires: Prototype Lab
+	- Grants: Increases clip size from 100 to 125, increases reload speed by 40%
+### GL Upgrade 1 added:
+	- Cost: 15 tRes
+	- Research Time: 60 seconds
+	- Requires: Advanced Armory
+	- Grants: Adds a fragmentation effect, 4 fragments are triggered when a grenade explodes dealing 20 additional damage each
+### ARC Upgrade 1 added:
+	- Cost: 15 tRes
+	- Research Time: 60 seconds
+	- Requires: Robotics Factory
+	- Grants: Increases movement speed from 2.0 to 3.0, and from 0.8 to 1.8 when in combat/on infestation
+### ARC Upgrade 2 added:
+	- Cost: 30 tRes
+	- Research Time: 120 seconds
+	- Requires: ARC Robotics Factory
+	- Grants: Increases damage from 450 to 550.
+### Nano Armor Upgrade added:
+	- Cost: 30 tRes
+	- Research Time: 120 seconds
+	- Requires: Prototype Lab
+	- Grants: Heals 1 armor per second when out of combat.	
+### Power Nodes:
+	- Disabled
+### Nano Shield:
+	- Disabled
+### Power Surge:
+	- Disabled
