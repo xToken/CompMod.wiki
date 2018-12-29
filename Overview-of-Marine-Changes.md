@@ -39,6 +39,8 @@
 	- Increased player welding rate from 20 to 30
 	- Increased structure repair rate from 90 to 120
 	- Welders do not drop on death now (you still always respawn with one, and can drop it for a teammate)
+	- Welder attack 'cone' lowered from 2.0/2.0 to 0.5/0.8
+	- Welder attack range lowered from 2.4 to 1.7
 ### Flamethrower
 	- Cost decreased from 20 to 10 pRes
 	- Lowered damage from 25 to 16
