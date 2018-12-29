@@ -1,6 +1,6 @@
 ## Changes vs Vanilla NS2
 ### Aliens:
-	#### Skulk:
+#### Skulk:
 	- Adjusted wallhop to allow better chaining of jumps
 	- Speed increased to 8.0 from 7.25
 	- Decreased model size by 10% from the front
