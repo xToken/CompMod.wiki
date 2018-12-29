@@ -8,6 +8,7 @@
 - Decreased bite cone from 1.0 and 1.2 to 0.8 and 1.0
 ### Gorge:
 - Babbler health increased from 10 to 11, removed damage limitation of 5 per hit.
+- Decreased web health from 80 to 40
 ### Onos:
 - Disabled 'Stampede' effects, cannot charge through players and doesn't send marines flying.
 ### Fade:
