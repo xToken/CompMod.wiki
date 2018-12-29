@@ -20,6 +20,7 @@
 	- Gorge Tunnel:
 		 - Cost increased from 3 to 4 pRes
 		 - Build time increased from 18.5 to 25
+		 - Requires commander to research
 	- Hydra:
 		 - Cost decreased from 3 to 0
 		 - Build time decreased from 13 to 10
@@ -136,6 +137,10 @@
 	- Infestation spreads further (25m up from 20m)
 ### Biomass:
 	- No longer researchable
+### Nutrient Mist:
+	- Disabled
+### Contamination:
+	- Disabled
 ### Researches:
 	- Leap research cost increased from 15 to 20
 	- Leap research time increased from 40 to 60
