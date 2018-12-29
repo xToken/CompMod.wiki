@@ -5,6 +5,8 @@
 [Overview of Alien Changes](https://github.com/xToken/CompMod/wiki/Overview-of-Alien-Changes)
 
 [Overview of Marine Changes](https://github.com/xToken/CompMod/wiki/Overview-of-Marine-Changes)
+
+[Other Changes](https://github.com/xToken/CompMod/wiki/Other-Changes)
 ***
 [Alien Ability Changes](https://github.com/xToken/CompMod/wiki/Alien-Ability-Changes)
 
@@ -17,5 +19,3 @@
 [Marine Team Changes](https://github.com/xToken/CompMod/wiki/Marine-Team-Changes)
 
 [Marine Weapon Changes](https://github.com/xToken/CompMod/wiki/Marine-Weapon-Changes)
-
-[Other Changes](https://github.com/xToken/CompMod/wiki/Other-Changes)
