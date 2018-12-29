@@ -1,6 +1,6 @@
-## Changes vs Vanilla NS2
-### Aliens:
-#### Skulk:
+# Changes vs Vanilla NS2
+## Aliens:
+### Skulk:
 	- Adjusted wallhop to allow better chaining of jumps
 	- Speed increased to 8.0 from 7.25
 	- Decreased model size by 10% from the front
@@ -8,8 +8,7 @@
 	- Skulks will respawn with their last evolved upgrades in full effect
 	- Automatically selected upgrades for Skulks is disabled
 	- Maximum carapace armor increased from 30 to 40
-
-#### Gorge:
+### Gorge:
 	- Speed increased to 6.75 from 6.0
 	- Air control increased to 18 from 6
 	- Air friction lowered to .12-.15 from .2
@@ -37,8 +36,7 @@
 		 - Health increased from 10 to 11, removed damage limitation of 5 per hit.
 	- Web:
 		 - Decreased web health from 80 to 40
-
-	#### Lerk:
+### Lerk:
 	- flying speed increased to 13.25 from 13
 	- Cost decreased from 21 to 15 pRes
 	- Upgrade cost lowered from 3 to 2 pRes
@@ -47,8 +45,7 @@
 	- Maximum carapace armor increased from 60 to 80
 	- Bite:
 		 - poison effect on bite removed.
-
-	#### Fade:
+### Fade:
 	- Added slightly modified ceiling fix for crouching fades
 	- Ground speed increased to 6.5 from 6.2
 	- Blink speed increased to 14.5 from 14
@@ -57,8 +54,7 @@
 	- Health increased from 250 to 300
 	- Base armor lowered from 80 to 70
 	- Maximum carapace armor increased from 120 to 160
-
-	#### Onos:
+### Onos:
 	- Cost reduced from 40 to 35
 	- Disabled 'Stampede' effects, cannot charge through players and doesn't send marines flying.
 	- Speed increased to 7.0 from 6.6
@@ -68,14 +64,12 @@
 	- Health decreased from 900 to 850
 	- Base armor decreased from 450 to 400
 	- Maximum carapace armor increased from 650 to 750
-
-	#### Traits:
+### Traits:
 	- Regeneration:
 		 - Regeneration always works in combat, up to 12% health per tick
 	- Focus:
 		 - Focus attack speed cooldown now scales with Veil levels
-
-	#### Drifter
+### Drifter
 	- Health decreased from 300 to 150
 	- Armor decreased from 20 to 0 
 	- Hover height lowered from 1.2 to 1
@@ -84,8 +78,7 @@
 	- Enzyme radius decreased from 6.5 to 6
 	- Hallucination Cloud radius decreased from 8 to 6
 	- Hallucination lifetime decreased from 30 to 15 seconds
-
-	#### Crag:
+### Crag:
 	- Increased move speed from 1.5 to 3
 	- Infestation is no longer required to build, will spread automatically (10m)
 	- Will not auto-build off infestation
@@ -99,8 +92,7 @@
 	- Heal Wave is now 2x the healing (increased from 1.3)
 	- Heal Wave duration lowered from 8 to 6
 	- Heal Wave cost lowered from 3 to 2
-
-	#### Shift:
+### Shift:
 	- Increased move speed from 1.5 to 3
 	- Infestation is no longer required to build, will spread automatically (10m)
 	- Will not auto-build off infestation
@@ -110,8 +102,7 @@
 	- Passive energize effect only provides 7 energy per second
 	- New Active Ability to provide energy at the original rate (15/s).
 	- Costs 2 tRes, lasts for 6s with 6s cooldown
-
-	#### Shade:
+### Shade:
 	- Increased move speed from 1.5 to 3
 	- Infestation is no longer required to build, will spread automatically (10m)
 	- Will not auto-build off infestation
@@ -119,43 +110,34 @@
 	- Adjusted health from 750/1500 to 500/800
 	- Adjusted armor from 0/0 to 50/100
 	- Lowered cost from 13 to 10
-
-	#### Whip:
+### Whip:
 	- Whip cost increased from 13 to 15
-
-	#### Shell:
+### Shell:
 	- Infestation is no longer required to build, will spread automatically (10m)
 	- Will not auto-build off infestation
 	- Two Shells cost increased from 15 to 25
 	- Three Shells cost increased from 15 to 35
-
-	#### Spur:
+### Spur:
 	- Infestation is no longer required to build, will spread automatically (10m)
 	- Will not auto-build off infestation
 	- Two Spurs cost increased from 15 to 25
 	- Three Spurs cost increased from 15 to 35
-
-	#### Veil:
+### Veil:
 	- Infestation is no longer required to build, will spread automatically (10m)
 	- Will not auto-build off infestation
 	- Two Veils cost increased from 15 to 25
 	- Three Veils cost increased from 15 to 35
-
-	#### Harvester:
+### Harvester:
 	- Adjusted health from 2000/2300 to 1800/2000
 	- Adjusted armor from 200/320 to 10/200
 	- Harvester cost increased to 10
-
-	#### Cyst:
+### Cyst:
 	- Removed from the game
-
-	#### Hive:
+### Hive:
 	- Infestation spreads further (25m up from 20m)
-
-	#### Biomass:
+### Biomass:
 	- No longer researchable
-
-	#### Researches:
+### Researches:
 	- Leap research cost increased from 15 to 20
 	- Leap research time increased from 40 to 60
 	- Leap research requires two hives
