@@ -2,8 +2,6 @@
 - Added predicted doors
 - Tournament mode is now networked to clients
 - Health bars are disabled in tournament mode
-- Robotics Factory no longer requires Infantry Portal to be dropped first
-- Extractors & Robotics Factory require Command Station (:D)
 - Added texture remapping system to allow for new tech icons
 ***
 ## ProGMod R1 B4 (15-12-18)
