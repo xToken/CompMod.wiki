@@ -4,7 +4,7 @@
 
 [Overview of Marine Changes](https://github.com/xToken/CompMod/wiki/Overview-of-Marine-Changes)
 
-[Other Changes](https://github.com/xToken/CompMod/wiki/Other-Changes)
+[Overview of Other Changes](https://github.com/xToken/CompMod/wiki/Other-Changes)
 ***
 [Recent Changes](https://github.com/xToken/CompMod/wiki/Changelog-from-most-recent-patch)
 ***
