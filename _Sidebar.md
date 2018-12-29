@@ -1,13 +1,14 @@
 [Homepage](https://github.com/xToken/CompMod/wiki)
 
-[Recent Changes](https://github.com/xToken/CompMod/wiki/Changelog-from-most-recent-patch)
-
 [Overview of Alien Changes](https://github.com/xToken/CompMod/wiki/Overview-of-Alien-Changes)
 
 [Overview of Marine Changes](https://github.com/xToken/CompMod/wiki/Overview-of-Marine-Changes)
 
 [Other Changes](https://github.com/xToken/CompMod/wiki/Other-Changes)
 ***
+[Recent Changes](https://github.com/xToken/CompMod/wiki/Changelog-from-most-recent-patch)
+***
+
 [Alien Ability Changes](https://github.com/xToken/CompMod/wiki/Alien-Ability-Changes)
 
 [Alien Lifeform Changes](https://github.com/xToken/CompMod/wiki/Alien-Lifeform-Changes)
