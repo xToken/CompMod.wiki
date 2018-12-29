@@ -8,7 +8,8 @@
 ***
 [Recent Changes](https://github.com/xToken/CompMod/wiki/Changelog-from-most-recent-patch)
 ***
-
+Historical Lists of changes per version:
+***
 [Alien Ability Changes](https://github.com/xToken/CompMod/wiki/Alien-Ability-Changes)
 
 [Alien Lifeform Changes](https://github.com/xToken/CompMod/wiki/Alien-Lifeform-Changes)
