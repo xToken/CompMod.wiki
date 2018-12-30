@@ -44,7 +44,7 @@
 	- Base armor decreased from 45 to 20
 	- Maximum carapace armor increased from 60 to 80
 	- Bite:
-		 - poison effect on bite removed.
+		 - Poison effect on bite removed.
 ### Fade:
 	- Added slightly modified ceiling fix for crouching fades
 	- Ground speed increased to 6.5 from 6.2
