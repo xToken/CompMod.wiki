@@ -133,6 +133,10 @@
 	- Harvester cost increased to 10
 ### Hive:
 	- Infestation spreads further (25m up from 20m)
+	- Cost increased from 40 to 50 tRes
+	- Healing rate lowered from 1s to 2s
+### Healing:
+	- Armor now heals at half the rate of health
 ### Cyst:
 	- Disabled
 ### Biomass:
@@ -143,8 +147,10 @@
 	- Disabled
 ### Rupture:
 	- Disabled
+### Focus:
+	- Disabled
 ### Researches:
-	- Leap research cost increased from 15 to 20
+	- Leap research cost increased from 15 to 25
 	- Leap research time increased from 40 to 60
 	- Leap research requires two hives
 	- Xenocide research cost increased from 25 to 35
