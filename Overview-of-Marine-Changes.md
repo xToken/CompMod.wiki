@@ -54,6 +54,8 @@
 	- Now benefits from weapon upgrades
 ### Pistol:
 	- Changed damage type to Normal
+### Axe:
+	- Fixed no-reg issue and slightly adjusted animations
 ### Mines:
 	- Cost lowered from 10 to 5 pRes
 	- Health increased from 30 to 80
