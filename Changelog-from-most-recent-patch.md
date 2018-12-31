@@ -1,3 +1,16 @@
+## ProGMod R1 B13 (30-12-18)
+### Hive:
+- Cost increased to 50 tRes from 40
+- Healing rate lowered from 1s to 2s
+### Leap:
+- Research cost increased from 20 to 25 tRes
+### Axe:
+- Fixed no-reg issue and slightly adjusted animations
+### Focus:
+- Disabled
+### Healing:
+- Armor now heals at half the rate of health
+***
 ## ProGMod R1 B12 (28-12-18)
 ### Marine Bullet Weapons:
 - Reverted bullet size change.  This will be revisited later based on additional testing to be conducted.
