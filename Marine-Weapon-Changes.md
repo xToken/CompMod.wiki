@@ -1,3 +1,7 @@
+## ProGMod R1 B13 (30-12-18)
+### Axe:
+- Fixed no-reg issue and slightly adjusted animations
+***
 ## ProGMod R1 B12 (28-12-18)
 ### Marine Bullet Weapons:
 - Reverted bullet size change.  This will be revisited later based on additional testing to be conducted.
