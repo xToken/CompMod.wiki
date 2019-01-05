@@ -10,6 +10,8 @@
 	- Hydra health/armor changed to 650/100 (No longer matures)
 	
 	- Harvester armor changed from 10/200 to 200/300
+
+	- Hive now heals 6%/s, up from 4% previously.  (Vanilla is 8%)
 	
 	- Adrenaline reworked:
 		- Below rates are for 3 Spurs
