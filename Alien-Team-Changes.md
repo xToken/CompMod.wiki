@@ -1,3 +1,8 @@
+## ProGMod R1 B13 (30-12-18)
+### Hive:
+- Cost increased to 50 tRes from 40
+- Healing rate lowered from 1s to 2s
+***
 ## ProGMod R1 B11 (26-12-18)
 ### Crag:
 - Increased move speed from 1.5 to 3
