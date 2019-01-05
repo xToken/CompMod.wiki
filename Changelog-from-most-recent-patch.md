@@ -12,11 +12,12 @@
 	- Harvester armor changed from 10/200 to 200/300
 	
 	- Adrenaline reworked:
-		- Skulk rate is 60% energy regen
-		- Gorge rate is 45% energy regen
-		- Lerk rate is 90% energy regen
-		- Fade rate is 150% energy regen
-		- Onos rate is 120% energy regen
+		- Below rates are for 3 Spurs
+		- Skulk rate is an additional 60% energy regen
+		- Gorge rate is an additional 45% energy regen
+		- Lerk rate is an additional 90% energy regen
+		- Fade rate is an additional 150% energy regen
+		- Onos rate is an additional 120% energy regen
 		
 	- Parasite duration lowered from 44 to 30
 	- Spit damage type changed to Normal
