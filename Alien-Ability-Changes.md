@@ -1,3 +1,9 @@
+## ProGMod R1 B13 (30-12-18)
+### Leap:
+- Research cost increased from 20 to 25 tRes
+### Focus:
+- Disabled
+***
 ## ProGMod R1 B10 (23-12-18)
 ### Bilebomb:
 - Bilebomb moved to hive 1 tech
