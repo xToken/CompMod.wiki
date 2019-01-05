@@ -5,7 +5,7 @@
 	- Fade gestate time lowered from 25 to 13
 	- Onos gestate time lowered from 30 to 16
 	
-	- Skulk armor lowered from 10/40 to 5/35
+	- Skulk armor lowered from 10/40 to 5/35 (base/full carapace)
 	
 	- Hydra health/armor changed to 650/100 (No longer matures)
 	
@@ -62,7 +62,7 @@
 	- Echo now has an effect triggered at the destination when something is being teleported in
 	
 	- Drifters now build from the Hive
-	- Drifters take 3 minutes to build
+	- Drifters take 3 seconds to build
 	
 	- Maturity is now Sustenance
 	- Nutrient Mist is now single target, and increases structure sustenance only.
