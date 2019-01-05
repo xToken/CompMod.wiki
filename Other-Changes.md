@@ -9,3 +9,4 @@
 		- Rate was 1.25 previously (0.125 per 6 second interval)
 ### Others:
 	- Health bars are disabled in tournament mode
+	- Armor now heals at half the rate of health
