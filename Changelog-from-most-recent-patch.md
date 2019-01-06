@@ -1,5 +1,23 @@
 # ProGMod R2 B1 (5-1-19)
 ## Alien:
+    - Lerk spikes spread reduced from 4 to 2.8
+    - Gorge tunnel research cost reduced from 20 to 10 tRes
+    - Offensive, Defensive & Movement trait researches reduced from 20 to 10 tRes
+    - Skulk armor increased from 5 to 10
+    - Lerk health increased from 190 to 200
+    - Lerk armor increased from 20/80 to 30/90
+    - Crag/Shift/Shade health increased from 1000 to 1200
+    - Mist moved to a global alien commander ability
+    - Added shift active and drifter abilities to commander assist menu to ease use
+## Marine:
+    - Extractor armor reduced by 200
+    - HeavyMachineGun damage reduced from 14 to 13
+    - Enabled DualRailgun
+## Misc:
+    - Removed view angle logging/fix
+***
+# ProGMod R2 B1 (5-1-19)
+## Alien:
 	- Swapping an upgrade now takes an additional 2 seconds
 	- Lerk gestate time lowered from 15 to 10
 	- Fade gestate time lowered from 25 to 13
