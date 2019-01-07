@@ -1,4 +1,4 @@
-# ProGMod R2 B3 (6-1-19)
+# ProGMod R2 B3 (7-1-19)
 ## Marines:
 	- Increased phase gate minimum phase time to 0.3 seconds
 	- Slightly decreased railgun spread
