@@ -1,47 +1,4 @@
-# See the new changelogs at ## [NS2 Progressive Mod Homepage](https://xtoken.github.io/CompMod/)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# See the new changelogs at [NS2 Progressive Mod Homepage](https://xtoken.github.io/CompMod/)
 
 ### ProG Mod Overview:
 
