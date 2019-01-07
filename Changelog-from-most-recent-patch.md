@@ -15,14 +15,14 @@
 	- Sustenance now increases & decays at a constant rate, takes 2 minutes to go from 100% to 0%
 	- Structures now start at 0% sustenance
 	- Armor now heals at double the rate of health again (Same as vanilla)
-	### Onos:
-		- Onos Charging sensitivity reduction removed
-		- Lowered delay between charges from 1 to 0.25 seconds
-		- Lowered time to accelerate to full charge speed from 0.5 to 0.25 seconds
-		- Increased charge energy cost from 20 to 30/second
-		- Increased base health from 850 to 900
-		- Gore now deals 75 damage
-		- Gore damage type changed to QuadStructural
+### Onos:
+	- Onos Charging sensitivity reduction removed
+	- Lowered delay between charges from 1 to 0.25 seconds
+	- Lowered time to accelerate to full charge speed from 0.5 to 0.25 seconds
+	- Increased charge energy cost from 20 to 30/second
+	- Increased base health from 850 to 900
+	- Gore now deals 75 damage
+	- Gore damage type changed to QuadStructural
 ## Bug Fixes:
 	- Fixed crush HUD icons overwritting movement icons
 	- Fixed purchasing second/third upgrades costing the same as purchasing all 2/3 at once, instead of just the cost of the new upgrade
