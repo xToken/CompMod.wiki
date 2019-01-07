@@ -53,7 +53,7 @@
 	- Bite:
 		 - Poison effect on bite removed.
 	- Spikes:
-		 - Spread reduced from 4 to 2.8
+		 - Spread reduced from 4 to 3.1
 	- Spores:
 		 - Damage type changed to Normal
 		 - Damage increased from 15 to 20/s
@@ -65,7 +65,7 @@
 	- Blink speed increased to 14.5 from 14
 	- Cost decreased from 37 to 25 pRes
 	- Upgrade cost decreased from 5 to 3 pRes
-	- Health increased from 250 to 300
+	- Health increased from 250 to 350
 	- Base armor lowered from 80 to 70
 	- Gestate time lowered from 25 to 13 seconds
 	- Maximum carapace armor increased from 120 to 160
@@ -78,13 +78,19 @@
 	- Charge speed increased to 13 from 12.5
 	- Cost decreased from 62 to 40 pRes
 	- Upgrade cost decreased from 8 to 4 pRes
-	- Health decreased from 900 to 850
 	- Base armor decreased from 450 to 400
 	- Maximum carapace armor increased from 650 to 750
 	- Gestate time lowered from 30 to 16 seconds
+	- Gore:
+		- Damage reduced to 75
+		- Damage type changed from structural to QuadStructural
 	- Charge:
 		 - No longer knocks marines back
 		 - No longer allows you to charge through marines
+		 - No longer reduces your mouse sensitivty while charging
+		 - Lowered delay between charges from 1 to 0.25 seconds
+		 - Lowered time to accelerate to full charge speed from 0.5 to 0.25 seconds
+		 - Increased charge energy cost from 20 to 30/second
 	- Stomp:
 		 - Damage type changed to normal from heavy
 ### Traits:
@@ -93,8 +99,9 @@
 	- Once the trait category is research, the trait structure can be built (Veil, Shell, Spur)
 	- Initially aliens start with only 1 trait slot, any trait type can be equipped in the slot
 	- Additional trait slots can be researched by the commander for 25 & 35 tRes respectively
+	- Swapping an upgrade now takes an additional 2 seconds of gestation time
 	- Movement (Spurs):
-		- Celerity
+		- Celerity: Increases speed by 0.6 per Spur
 		- Adrenaline:
 			- Below rates are for 3 Spurs
 			- Skulk - additional 60% energy regen
@@ -103,17 +110,23 @@
 			- Fade - additional 150% energy regen
 			- Onos - additional 120% energy regen
 	- Defensive (Shells):
-		- Regeneration:
-			- Regeneration always works in combat, up to 12% health per tick
-		- Carapace
+		- Regeneration: Regeneration always works in combat, up to 12% health per tick
+		- Carapace: Increases armor:
+			- Skulk - Additional 10 armor per Shell
+			- Gorge - Additional 10 armor per Shell
+			- Lerk - Additional 10 armor per Shell
+			- Fade - Additional 10 armor per Shell
+			- Onos - Additional 10 armor per Shell
 	- Offensive (Veils):
-		- Aura:
-			- No longer shows enemies through walls, will trigger a 'heartbeat' sound for them
-		- Crush
+		- Aura: No longer shows enemies through walls
+		- Crush: Increases structural damage & damage to Exos
 ### Maturity:
 	- Now called Sustenance
 	- Sustenance now passively decreases, requiring structures to be regularly misted to maintain the benefits
 	- Structure passives and actives (Crag, Shift, Shade) scale with with sustenance level
+	- Each mist gives 33% sustenance over 10 seconds, and can be stacked up to 3 times
+	- After the mist effect has ended, the structure will not lose sustenance for an additional 10 seconds
+	- Structures start at 0% sustenance
 ### Nutrient Mist:
 	- Moved to global Alien Commander ability
 	- Single target only
@@ -124,6 +137,7 @@
 	- Now requires the individual structure to be targetted first, then the target location
 	- The Drifter now casts echo
 	- Hives can now be echoed for 50 tRes
+	- Echoing all other structures costs 3 tRes
 	- Echo now has an effect triggered at the destination when something is being teleported in
 ### Hallucination:
 	- Now requires the Offensive Traits research
@@ -138,8 +152,9 @@
 ### Drifter
 	- Drifters now build from the Hive
 	- Drifters take 3 seconds to build
-	- Health decreased from 300 to 150
+	- Health decreased from 300 to 250
 	- Armor decreased from 20 to 0 
+	- Will now be healed by the hive
 	- Hover height lowered from 1.2 to 1
 	- Cost decreased from 8 to 5 tRes
 	- Built from the hive, takes 3 seconds
@@ -151,7 +166,7 @@
 	- Increased move speed from 1.5 to 3
 	- Infestation is no longer required to build, will spread automatically (10m)
 	- Will not auto-build off infestation
-	- Adjusted health from 600/700 to 400/800
+	- Adjusted health from 600/700 to 400/1000
 	- Adjusted armor from 200/340 to 100/200
 	- Lowered cost from 13 to 10
 	- Healing range decreased from 14 to 12
@@ -165,7 +180,7 @@
 	- Increased move speed from 1.5 to 3
 	- Infestation is no longer required to build, will spread automatically (10m)
 	- Will not auto-build off infestation
-	- Adjusted health from 750/1100 to 450/900
+	- Adjusted health from 750/1100 to 450/1100
 	- Lowered cost from 13 to 10
 	- Energize range decreased from 17 to 12
 	- Passive energize effect only provides 4 energy per second
@@ -177,7 +192,7 @@
 	- Infestation is no longer required to build, will spread automatically (10m)
 	- Will not auto-build off infestation
 	- Cloak/Ink ranges decreased from 17 to 15
-	- Adjusted health from 750/1500 to 500/1000
+	- Adjusted health from 750/1500 to 500/1200
 	- Adjusted armor from 0/0 to 50/100
 	- Lowered cost from 13 to 10
 	- Gains a detection passive above 80% sustenance, that shows aura icons on marines like obs detection
@@ -209,8 +224,6 @@
 	- Healing rate lowered from 1s to 2s
 ### Healing:
 	- Armor now heals at half the rate of health
-### Traits:
-	- Swapping an upgrade now takes an additional 2 seconds of gestation time
 ### Cyst:
 	- Disabled
 ### Biomass:
