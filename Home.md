@@ -1,3 +1,6 @@
+# See the new changelogs at https://xtoken.github.io/CompMod/
+
+
 ### ProG Mod Overview:
 
 ## Economy
