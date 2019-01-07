@@ -11,3 +11,4 @@
 	- Health bars are disabled in tournament mode
 	- Added binding for commander to toggle health bars being visible on all friendlies (Default H)
 	- Adjusted medpack/ammopack drops and order issuing to limit early scouting abilities
+	- Spectators can now see maturity levels on alien structures
